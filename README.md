@@ -1,5 +1,5 @@
 # algorithm_python
-algorithm_python
+Gemini（ジェミニ）さん著作
 ## 1. FizzBuzz
 ### 1.1 判断
 1. 減算による剰余・・・・・・・・・・・・・・・[FizzBuzzMod.py](FizzBuzzMod.py)
