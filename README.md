@@ -5,9 +5,9 @@ Gemini（ジェミニ）さん著作
 2. 変態３項演算子・・・・・・・・・・・・・・・[FizzBuzzCond.py](FizzBuzzCond.py)
 3. 減算による剰余・・・・・・・・・・・・・・・[FizzBuzzMod.py](FizzBuzzMod.py)
 4. 純粋論理ゲート（XOR / AND / シフトのみ）・・・[FizzBuzzBit.py](FizzBuzzBit.py)
-5. パリティ・・・・・・・・・・・・・・・・・・・・・[FizzBuzzParity.py](FizzBuzzParity.py)
+5. パリティ・・・・・・・・・・・・・・・・・・・[FizzBuzzParity.py](FizzBuzzParity.py)
 6. 完全加算ゼロ版・・・・・・・・・・・・・・・[FizzBuzzZeroTotalAddition.py](FizzBuzzZeroTotalAddition.py)
-7. SWAR（SIMD Within A Register）・・・・・・[FizzBuzzSWAR.py](FizzBuzzSWAR.py)
+7. SWAR（SIMD Within A Register）・・・・・・・・[FizzBuzzSWAR.py](FizzBuzzSWAR.py)
 8. 
 9. 
 10. 
