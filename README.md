@@ -5,7 +5,8 @@ Gemini（ジェミニ）さん著作
 2. 変態３項演算子・・・・・・・・・・・・・・・[FizzBuzzCond.py](FizzBuzzCond.py)
 3. 減算による剰余・・・・・・・・・・・・・・・[FizzBuzzMod.py](FizzBuzzMod.py)
 4. 純粋論理ゲート（XOR / AND / シフトのみ）・・・[FizzBuzzBit.py](FizzBuzzBit.py)
-
+5. パリティ・・・・・・・・・・・・・・・・・・[FizzBuzzParity.py](FizzBuzzParity.py)
+6. 
 ## 2. 円周率
 aa
 
