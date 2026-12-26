@@ -2,4 +2,4 @@
 algorithm_python
 
 # お品書き
-##1. FizzBuzz
+## 1. FizzBuzz
