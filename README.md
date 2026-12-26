@@ -6,7 +6,11 @@ Gemini（ジェミニ）さん著作
 3. 減算による剰余・・・・・・・・・・・・・・・[FizzBuzzMod.py](FizzBuzzMod.py)
 4. 純粋論理ゲート（XOR / AND / シフトのみ）・・・[FizzBuzzBit.py](FizzBuzzBit.py)
 5. パリティ・・・・・・・・・・・・・・・・・・[FizzBuzzParity.py](FizzBuzzParity.py)
-6. 
+6. 完全加算ゼロ版・・・・・・・・・・・・・・・[FizzBuzzZeroTotalAddition.py](FizzBuzzZeroTotalAddition.py)
+7. SWAR（SIMD Within A Register）・・・・・・[FizzBuzzSWAR.py](FizzBuzzSWAR.py)
+8. 
+9. 
+10. 
 ## 2. 円周率
 aa
 
