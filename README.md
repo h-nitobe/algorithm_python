@@ -19,5 +19,7 @@
 10. LFSRSWAR64（Linear Feedback Shift Register）・[FizzBuzzLFSRSWAR64.py](FizzBuzzLFSRSWAR64.py)
 11. 
 ## 3. 円周率
-aa
+1. モンテカルロ　・・・・・・・・・・・・・・・・・[pi_montecarlo_anime.py](pi_montecarlo_anime.py)
+2. ビュフォンの針　・・・・・・・・・・・・・・・・[pi_buffon.py](pi_buffon.py)
+3. ニュートン級数展開　・・・・・・・・・・・・・・[pi_isaac.py](pi_isaac.py)
 
