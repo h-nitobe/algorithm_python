@@ -9,7 +9,7 @@ Gemini（ジェミニ）さん著作
 6. 完全加算ゼロ版・・・・・・・・・・・・・・・[FizzBuzzZeroTotalAddition.py](FizzBuzzZeroTotalAddition.py)
 7. SWAR（SIMD Within A Register）・・・・・・・・[FizzBuzzSWAR.py](FizzBuzzSWAR.py)
 8. SWAR64（SIMD Within A Register 64）・・・・・[FizzBuzzSWAR64.py](FizzBuzzSWAR64.py)
-9. 
+9. LFSRSWAR64・・・・・・・・・・・・・・・・・・・[FizzBuzzLFSRSWAR64.py](FizzBuzzLFSRSWAR64.py)
 10. 
 ## 2. 円周率
 aa
