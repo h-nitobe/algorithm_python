@@ -1,11 +1,13 @@
 #
 #   FizzBuzzMod.py
 #
+#   Hiroaki Nitobe
+#   2026/12/15
 #
-#
+
 from functools import partial
 
-# 割り算を使わない剰余
+# 減算ループによる剰余
 def mod(n, d):
     while n >= d:
         n -= d

@@ -29,4 +29,4 @@ for comb in itertools.combinations_with_replacement("0123456789", 4):
     path.append(curr)
 
   # 1パターンごとに変化の道のりを印字（最後の重複分は除外して表示）
-  print(f"{''.join(comb)} : {' -> '.join(path[:-1])} (回数: {len(path)-2}回)")
+  print(f"{''.join(comb)} : {' -> '.join(path[:-1])} ({len(path)-2})")
