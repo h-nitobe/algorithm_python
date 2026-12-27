@@ -1,6 +1,6 @@
 # algorithm_python
 新渡戸広明／Gemini（ジェミニ）　共著
-## 1. 高等学校　情報Ⅰ　（数研出版）　巻末実習
+## 1. 高等学校　情報Ⅰ　（数研出版）
 1. 巻末実習２　プログラミング（１）平方根の近似計算・・・[app2_pro1_root.py](app2_pro1_root.py)
 2. 巻末実習３　プログラミング（２）フィボナッチ数列１・・[app3_pro2_fib1.py](app3_pro2_fib1.py)
 3. 巻末実習３　プログラミング（２）フィボナッチ数列２・・[app3_pro2_fib2.py](app3_pro2_fib2.py)
