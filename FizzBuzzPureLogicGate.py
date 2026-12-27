@@ -35,7 +35,11 @@
 # • 15 = 1111 (b0=1, b1=1, b2=1, b3=1)
 # これをビット演算だけで書くと、以下のコードで完結します（加算もループもなし）。
 
+DEBUG = 0
 c = 0
+
+if DEBUG:
+    print("c     c f01 f23 f02 f15 fiz   b buz")
 for i in range(1, 101):
     c = (c + 1) & 15 or 1  # 1〜15 を循環 &:ビット演算 or:論理演算子 左辺が0ならば右辺（1）
     
@@ -43,14 +47,17 @@ for i in range(1, 101):
     f01 = (c ^ (c >> 1)) & 1          # b0 ^ b1
     f23 = ((c >> 2) ^ (c >> 3)) & 1   # b2 ^ b3
     f02 = (c ^ (c >> 2)) & 1          # b0 ^ b2
-    is_15 = c & (c >> 1) & (c >> 2) & (c >> 3)
+    f15 = c & (c >> 1) & (c >> 2) & (c >> 3)
     # 6,9 (p01 & p23 & p02) / 3,12 (~p01 & ~p23 & p02) / 15 (is_15)
-    is_fizz = (((f01 ^ f23 ^ 1) & f02) | is_15) & 1
+    is_fizz = (((f01 ^ f23 ^ 1) & f02) | f15) & 1
     
     # 5の倍数判定: 上位2bit と 下位2bit が一致 (5, 10, 15)
     b = (c ^ (c >> 2)) & 3
     is_buzz = ((b | (b >> 1)) ^ 1) & 1
 
-
-    print(("Fizz" * is_fizz + "Buzz" * is_buzz) or str(i), end=" ")
+    if DEBUG:
+        print(f"{c:02d} {c:04b}", end= " ")
+        print(" ", f01, " ", f23, " ", f02, " ", f15, " ", is_fizz, " ", b, " ", is_buzz)
+    else:
+        print(("Fizz" * is_fizz + "Buzz" * is_buzz) or str(i), end=" ")
 
